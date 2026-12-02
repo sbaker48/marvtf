@@ -118,6 +118,11 @@
 ; /test add_array_val(cash_areas, "drawbridge")
 ; /test add_array_val(cash_areas, "two_towers")
 
+; /let count=$(/get_array_count test cashtest)
+; /for i 1 {count} /get_array_val test cashtest %%{i}
+;
+; drawbridge
+; two_towers
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
