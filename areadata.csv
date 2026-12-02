@@ -13,7 +13,7 @@ aljerak,furn,279,214,
 all_gods,deso,220,231,
 amberley,roth,220,345,
 anaconda_ruins,roth,332,405,anacondas
-ancient_temple,deso,179,472,laku|ancient_temple_of_gods
+ancient_temple,deso,179,472,laku;ancient_temple_of_gods
 ancona,furn,189,88,
 animist,deso,328,414,
 animist_totem_furn,furn,143,161,
@@ -27,7 +27,7 @@ arska,laen,422,524,
 arthur,laen,311,404,
 astacia,luce,295,126,
 atlantis,furn,68,459,
-barbarian,roth,370,244,barbarians|barb
+barbarian,roth,370,244,barbarians;barb
 barb_arena,roth,277,131,
 barb_deso,deso,313,292,
 barb_laen,laen,297,513,
@@ -44,7 +44,7 @@ brimshire,deso,239,325,
 broken_forest,deso,507,119,
 buckthorn,deso,188,387,
 bunny_valley,laen,559,412,
-burning_village,deso,264,275,burnvill|villager_under_attack
+burning_village,deso,264,275,burnvill;villager_under_attack
 butterfly_farm,laen,439,278,
 campsite,roth,227,139,
 cartwheel,furn,192,143,
@@ -98,7 +98,7 @@ efiilas,luce,402,19,
 el_deagnoh,deso,175,221,
 elven_outpost,furn,165,10,
 elven_village,laen,727,135,
-enchanted_forest,furn,166,244,ikar|ikars
+enchanted_forest,furn,166,244,ikar;ikars
 eowyn,roth,220,148,
 evil_vale,roth,141,113,vale
 explorer,laen,310,381,
@@ -115,7 +115,7 @@ fraggle,luce,131,195,
 fulgurite_shop,laen,633,355,
 furn_ferry,furn,190,81,furn
 gauntlet,laen,350,242,
-ghost_liberator,deso,238,87,ghost_liberators|liberators|liberator|libs
+ghost_liberator,deso,238,87,ghost_liberators;liberators;liberator;libs
 gladiator,luce,148,148,
 goblin_citadel,deso,517,120,jurkajef
 goblin_farm,deso,338,368,
@@ -131,7 +131,7 @@ haunted_mansion,furn,187,116,
 hell,furn,130,248,
 hill_giants,roth,246,84,
 horn_durath,roth,221,265,
-horsehead_mountain,roth,380,203,inra|inras
+horsehead_mountain,roth,380,203,inra;inras
 hugoville,laen,594,467,von_huber
 hunt_master,laen,434,522,
 ice_castle,roth,453,31,
@@ -140,7 +140,7 @@ infection,furn,212,83,
 iron_mine,laen,613,410,
 ivory_tower,laen,508,347,
 ixixixiblat,laen,363,133,
-jondalars,luce,535,92,jond|beanstalk
+jondalars,luce,535,92,jond;beanstalk
 jungle_cave,furn,251,346,cavemen
 kalevala,roth,104,100,
 karatur,luce,49,250,akira
@@ -156,7 +156,7 @@ laen_ferry,laen,301,361,laen
 landfall,laen,264,408,
 lands_of_lore,luce,411,50,
 lanzia,luce,426,81,
-last_unicorn,deso,202,60,midnight_carnival|mnight
+last_unicorn,deso,202,60,midnight_carnival;mnight
 legolas,laen,532,263,
 lighthouse,roth,133,452,
 lonely_mountain,roth,148,51,
@@ -179,7 +179,7 @@ mesme,laen,298,122,
 millies,deso,194,368,
 mirkhold,roth,321,220,
 mirror_mine,luce,144,255,mirror
-misty_forest,laen,467,572,amazon|amazons
+misty_forest,laen,467,572,amazon;amazons
 mithil,laen,613,102,
 monk_furn,furn,195,104,
 monk,luce,392,148,
@@ -195,7 +195,7 @@ mountain_peak,furn,158,205,
 mushroom_hill,roth,166,198,
 mythical_valley,deso,248,385,mythical
 nasu,laen,341,489,
-navigator,roth,352,269,navigators|navs
+navigator,roth,352,269,navigators;navs
 ndoki,furn,168,331,
 necromancer,furn,270,135,necro
 nergal,furn,380,218,
@@ -324,14 +324,14 @@ snotling,deso,473,191,
 snow_devils,roth,257,245,
 snowy_peak,roth,158,147,
 soy,deso,166,356,
-squire,laen,335,460,squires|cavalier|cavaliers
+squire,laen,335,460,squires;cavalier;cavaliers
 stagira,luce,361,116,
 steaming_cavern,furn,397,304,
 stone_circle,laen,292,517,
 stone_garden,deso,491,478,
 stonehenge,roth,358,186,
 stouby,laen,516,585,
-st_patrics_abbey,renardy,20,21,st_patrics|abbey
+st_patrics_abbey,renardy,20,21,st_patrics;abbey
 sunderland,deso,243,51,
 taiga,roth,288,60,
 tarackia,deso,363,459,
@@ -355,7 +355,7 @@ toxic,deso,368,312,
 traders_house,roth,286,107,
 tralpecktor,deso,382,419,ancient_graveyard
 tree_nav,deso,79,433,
-tree_village,luce,234,151,cat|catfolk_tree
+tree_village,luce,234,151,cat;catfolk_tree
 trilloch_tower,luce,656,139,trillatower
 trilloch_zoo,furn,177,297,trillazoo
 troglodyte,luce,87,257,trogs

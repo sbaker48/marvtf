@@ -19,11 +19,11 @@
     /if ( alias !~ "" ) \
         /let i0=0%;\
 	/let i1=0%;\
-	/test i1 := strchr( alias, "|" )%;\
+	/test i1 := strchr( alias, ";" )%;\
 	/while ( i1 != -1 ) \
             /test add_area_alias( name, substr( alias, i0, i1-i0 ) )%;\
 	    /test i0 := i1 + 1%;\
-	    /test i1 := strchr( alias, "|", i0 )%;\
+	    /test i1 := strchr( alias, ";", i0 )%;\
 	/done%;\
         /test add_area_alias( name, substr( alias, i0 ) )%;\
     /endif
@@ -72,7 +72,7 @@
     /test purge_array( "aliases" )%;\
     /test f := tfopen("marvtf/areadata.csv","r")%;\
     /while (tfread(f, line) >= 0) \
-        /if (regmatch("^([A-Za-z_]*),([A-Za-z_]*),([0-9]*),([0-9]*),([A-Za-z_|]*)", line)) \
+        /if (regmatch("^([A-Za-z_]*),([A-Za-z_]*),([0-9]*),([0-9]*),([A-Za-z_;]*)", line)) \
 	    /add_areadata_cont %{P1} %{P2} %{P3} %{P4} %{P5}%;\
 	/else \
 	    /echo no match for %{line}%;\
