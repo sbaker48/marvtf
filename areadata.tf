@@ -88,3 +88,19 @@
 
 /load_area_data
 /load_custom_area_data
+
+/def -i findarea = \
+    /let name=%{1}%;\
+    /let alias=$[get_array_val( "aliases", name )]%;\
+    /if ( alias !~ "" ) \
+        /test name := alias%;\
+    /endif%;\
+    /let destarea=$[get_array( "area", name )]%;\
+    /let destcont=$[get_array_val( destarea, "cont" )]%;\
+    /if (destcont =~ "") \
+        /echo No such area %{findstr}%;\
+    /else \
+        /eval /echo CONT $[get_array_val( destarea, "cont" )]%;\
+        /eval /echo COORDS $[get_array_val( destarea, "x" )] $[get_array_val( destarea, "y" )]%;\
+    /endif
+
