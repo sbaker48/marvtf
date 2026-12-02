@@ -70,7 +70,7 @@
     /let line=%;\
     /test purge_array( "area" )%;\
     /test purge_array( "aliases" )%;\
-    /test f := tfopen("marvtf/areas.csv","r")%;\
+    /test f := tfopen("marvtf/areadata.csv","r")%;\
     /while (tfread(f, line) >= 0) \
         /if (regmatch("^([A-Za-z_]*),([A-Za-z_]*),([0-9]*),([0-9]*),([A-Za-z_|]*)", line)) \
 	    /add_areadata_cont %{P1} %{P2} %{P3} %{P4} %{P5}%;\
